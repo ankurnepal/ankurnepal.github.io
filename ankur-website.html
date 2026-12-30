@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Ankur · digital marketing, social media & product sales in Nepal</title>
-  <meta name="description" content="Ankur is a registered Nepal-based digital marketing agency. Paid ads, social media management, websites, WhatsApp automation & product sales campaigns for Nepali businesses. Free audit in 24 hours.">
+  <meta name="description" content="Ankur is a Nepal-based digital marketing agency. Paid ads, social media management, websites, WhatsApp automation & product sales campaigns for Nepali businesses. Free audit in 24 hours.">
   <meta name="keywords" content="digital marketing Nepal, social media manager Kathmandu, Facebook ads Nepal, website design Nepal, product sales Nepal, WhatsApp automation">
   <meta name="robots" content="index, follow">
   <meta property="og:title" content="Ankur · digital marketing & product sales for Nepali businesses">
-  <meta property="og:description" content="Ads, social media management, websites, and product sales campaigns for Nepal's growing brands. Registered in Nepal · PAN/VAT invoice · Monthly billing.">
+  <meta property="og:description" content="Ads, social media management, websites, and product sales campaigns for Nepal's growing brands. Free audit in 24 hours.">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#0d2b1e">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -165,10 +165,10 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 1.25rem;
+      gap: 1.2rem;
       list-style: none;
       font-weight: 600;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
     }
 
     .nav-links a {
@@ -188,7 +188,7 @@
     .nav-cta {
       background: var(--navy);
       color: #fff !important;
-      padding: 0.55rem 1.15rem !important;
+      padding: 0.5rem 1.05rem !important;
       border-radius: 40px;
       font-weight: 700;
       border-bottom: none !important;
@@ -725,6 +725,328 @@
       transform: translateX(4px);
     }
 
+    /* ========== INDUSTRIES (STRONG FOCUS) ========== */
+    .industry-intro {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 1.75rem;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 1.75rem;
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .industry-intro-copy {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .industry-intro-copy h3 {
+      font-size: clamp(1.35rem, 2.3vw, 1.7rem);
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.2;
+    }
+
+    .industry-intro-copy p {
+      font-size: 0.94rem;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    .industry-intro-img-wrap {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow-sm);
+      min-height: 260px;
+    }
+
+    .industry-intro-img {
+      width: 100%;
+      height: 100%;
+      min-height: 260px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .industry-detail-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.35rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .industry-detail-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 1.5rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+
+    .industry-detail-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--marigold);
+    }
+
+    .industry-detail-head {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .industry-detail-icon {
+      width: 2.6rem;
+      height: 2.6rem;
+      border-radius: 12px;
+      background: rgba(232, 160, 32, 0.12);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--marigold-deep);
+      flex-shrink: 0;
+    }
+
+    .industry-detail-icon svg {
+      width: 22px;
+      height: 22px;
+    }
+
+    .industry-detail-card h4 {
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.25;
+    }
+
+    .industry-detail-card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    .industry-how {
+      background: var(--cream);
+      border-radius: var(--radius-sm);
+      padding: 0.85rem 0.95rem;
+      border: 1px dashed var(--line);
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+
+    .industry-how-title {
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--marigold-deep);
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .industry-how-title svg {
+      width: 13px;
+      height: 13px;
+    }
+
+    .industry-how-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      font-size: 0.82rem;
+      color: var(--ink-soft);
+      line-height: 1.45;
+    }
+
+    .industry-how-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.4rem;
+    }
+
+    .industry-how-list li::before {
+      content: '▸';
+      color: var(--marigold-deep);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .industry-result {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--navy);
+      background: rgba(232, 160, 32, 0.1);
+      padding: 0.45rem 0.75rem;
+      border-radius: 8px;
+      border-left: 3px solid var(--marigold);
+      margin-top: auto;
+    }
+
+    .industry-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 0.4rem;
+    }
+
+    .industry-chip {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 40px;
+      padding: 0.5rem 1rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--ink-soft);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .industry-chip::before {
+      content: '◆';
+      font-size: 0.58rem;
+      color: var(--marigold);
+    }
+
+    /* ========== PRICING (6 TIERS) ========== */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.35rem;
+      align-items: stretch;
+    }
+
+    .pricing-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 1.5rem 1.3rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      position: relative;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+
+    .pricing-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .pricing-card.popular {
+      border-color: var(--marigold);
+      background: linear-gradient(180deg, #fffdf8 0%, #ffffff 100%);
+      box-shadow: 0 12px 30px rgba(232, 160, 32, 0.16);
+    }
+
+    .pricing-card.preview {
+      border-color: var(--navy);
+      background: linear-gradient(180deg, #f6faf7 0%, #ffffff 100%);
+    }
+
+    .pricing-ribbon {
+      position: absolute;
+      top: -11px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--marigold);
+      color: var(--navy);
+      font-size: 0.66rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 0.22rem 0.7rem;
+      border-radius: 20px;
+      white-space: nowrap;
+      box-shadow: 0 4px 10px rgba(232, 160, 32, 0.3);
+    }
+
+    .pricing-card.preview .pricing-ribbon {
+      background: var(--navy);
+      color: var(--marigold-light);
+    }
+
+    .pricing-tier {
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--marigold-deep);
+    }
+
+    .pricing-name {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.2;
+    }
+
+    .pricing-price {
+      font-size: 1.75rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.1;
+    }
+
+    .pricing-price small {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .pricing-desc {
+      font-size: 0.84rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .pricing-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      font-size: 0.83rem;
+      color: var(--ink-soft);
+      flex: 1;
+      margin: 0.2rem 0;
+    }
+
+    .pricing-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.4rem;
+    }
+
+    .pricing-list svg {
+      width: 14px;
+      height: 14px;
+      color: var(--marigold-deep);
+      flex-shrink: 0;
+      margin-top: 0.2rem;
+    }
+
+    .pricing-card .btn {
+      width: 100%;
+      padding: 0.7rem 1.1rem;
+      font-size: 0.88rem;
+    }
+
     /* ========== SOCIAL MEDIA SPOTLIGHT ========== */
     .social-band {
       background: var(--card);
@@ -887,238 +1209,115 @@
       color: var(--muted);
     }
 
-    /* ========== PRICING ========== */
-    .pricing-grid {
+    /* ========== FOUNDING CLIENT OFFER (UPDATED: IMAGE ON RIGHT) ========== */
+    .founding-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1.35rem;
+      grid-template-columns: 1fr 0.9fr;
+      gap: 1.75rem;
       align-items: stretch;
+      max-width: 1000px;
     }
 
-    .pricing-card {
+    .founding-wrap {
       background: var(--card);
-      border: 1px solid var(--line);
+      border: 1.5px solid var(--marigold);
       border-radius: 18px;
-      padding: 1.6rem 1.4rem;
-      box-shadow: var(--shadow-sm);
+      padding: 1.75rem;
+      box-shadow: var(--shadow-md);
       display: flex;
       flex-direction: column;
-      gap: 0.75rem;
-      position: relative;
-      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+      justify-content: center;
     }
 
-    .pricing-card:hover {
-      transform: translateY(-4px);
-      box-shadow: var(--shadow-md);
+    .founding-wrap p {
+      font-size: 0.95rem;
+      color: var(--ink-soft);
+      margin-bottom: 1rem;
+      line-height: 1.65;
     }
 
-    .pricing-card.popular {
-      border-color: var(--marigold);
-      background: linear-gradient(180deg, #fffdf8 0%, #ffffff 100%);
-      box-shadow: 0 12px 30px rgba(232, 160, 32, 0.16);
-    }
-
-    .pricing-ribbon {
-      position: absolute;
-      top: -11px;
-      left: 50%;
-      transform: translateX(-50%);
-      background: var(--marigold);
-      color: var(--navy);
-      font-size: 0.68rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      padding: 0.25rem 0.75rem;
-      border-radius: 20px;
-      white-space: nowrap;
-      box-shadow: 0 4px 10px rgba(232, 160, 32, 0.3);
-    }
-
-    .pricing-name {
-      font-size: 1.15rem;
-      font-weight: 800;
-      color: var(--navy);
-    }
-
-    .pricing-price {
-      font-size: 1.85rem;
-      font-weight: 800;
-      color: var(--navy);
-      line-height: 1.1;
-    }
-
-    .pricing-price small {
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: var(--muted);
-    }
-
-    .pricing-desc {
-      font-size: 0.86rem;
-      color: var(--muted);
-    }
-
-    .pricing-list {
+    .founding-list {
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 0.45rem;
-      font-size: 0.86rem;
+      gap: 0.4rem;
+      margin-bottom: 1.1rem;
+      font-size: 0.88rem;
       color: var(--ink-soft);
-      flex: 1;
-      margin: 0.25rem 0;
     }
 
-    .pricing-list li {
+    .founding-list li {
       display: flex;
       align-items: flex-start;
       gap: 0.45rem;
     }
 
-    .pricing-list svg {
-      width: 15px;
-      height: 15px;
+    .founding-list li::before {
+      content: '▸';
       color: var(--marigold-deep);
+      font-weight: 700;
       flex-shrink: 0;
-      margin-top: 0.2rem;
     }
 
-    .pricing-card .btn {
-      width: 100%;
-      padding: 0.75rem 1.2rem;
-      font-size: 0.92rem;
-    }
-
-    /* ========== RESULTS BY INDUSTRY ========== */
-    .results-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 1.2rem;
-    }
-
-    .result-card {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      padding: 1.35rem 1.2rem;
-      box-shadow: var(--shadow-sm);
-      display: flex;
-      flex-direction: column;
-      gap: 0.5rem;
-      transition: transform 0.2s, border-color 0.2s;
-    }
-
-    .result-card:hover {
-      transform: translateY(-3px);
-      border-color: var(--marigold);
-    }
-
-    .result-icon {
-      width: 2.4rem;
-      height: 2.4rem;
-      border-radius: 10px;
-      background: rgba(232, 160, 32, 0.12);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--marigold-deep);
-    }
-
-    .result-icon svg {
-      width: 20px;
-      height: 20px;
-    }
-
-    .result-card h4 {
-      font-size: 1rem;
-      font-weight: 700;
-      color: var(--navy);
-    }
-
-    .result-card p {
-      font-size: 0.86rem;
-      color: var(--muted);
-      line-height: 1.55;
-    }
-
-    .result-metric {
-      font-size: 0.78rem;
-      font-weight: 700;
-      color: var(--marigold-deep);
-      margin-top: 0.15rem;
-    }
-
-    /* ========== TESTIMONIALS ========== */
-    .testimonials-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1.35rem;
-    }
-
-    .testimonial-card {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      padding: 1.5rem 1.35rem;
-      box-shadow: var(--shadow-sm);
-      display: flex;
-      flex-direction: column;
-      gap: 0.85rem;
+    .founding-image-wrap {
       position: relative;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow-md);
+      min-height: 300px;
+      background: var(--navy);
     }
 
-    .testimonial-quote {
-      font-size: 0.94rem;
-      color: var(--ink-soft);
-      line-height: 1.6;
-      font-style: italic;
+    .founding-image {
+      width: 100%;
+      height: 100%;
+      min-height: 300px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.5s ease;
     }
 
-    .testimonial-person {
+    .founding-image-wrap:hover .founding-image {
+      transform: scale(1.04);
+    }
+
+    .founding-image-badge {
+      position: absolute;
+      bottom: 1rem;
+      left: 1rem;
+      right: 1rem;
+      background: rgba(13, 43, 30, 0.92);
+      color: #fff;
+      padding: 0.85rem 1rem;
+      border-radius: 12px;
+      border: 1px solid rgba(232, 160, 32, 0.35);
       display: flex;
       align-items: center;
-      gap: 0.7rem;
-      margin-top: auto;
+      justify-content: space-between;
+      gap: 0.75rem;
     }
 
-    .testimonial-avatar {
-      width: 2.5rem;
-      height: 2.5rem;
-      border-radius: 50%;
-      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
-      color: var(--marigold);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 800;
-      font-size: 0.95rem;
-      flex-shrink: 0;
-    }
-
-    .testimonial-name {
-      font-size: 0.9rem;
+    .founding-image-badge strong {
+      display: block;
+      font-size: 0.92rem;
+      color: var(--marigold-light);
       font-weight: 700;
+    }
+
+    .founding-image-badge span {
+      font-size: 0.76rem;
+      color: #c8d8cc;
+    }
+
+    .founding-image-badge .badge-pill {
+      background: var(--marigold);
       color: var(--navy);
-      line-height: 1.2;
-    }
-
-    .testimonial-role {
-      font-size: 0.78rem;
-      color: var(--muted);
-    }
-
-    .testimonial-stars {
-      display: flex;
-      gap: 2px;
-      color: var(--marigold);
-    }
-
-    .testimonial-stars svg {
-      width: 14px;
-      height: 14px;
-      fill: currentColor;
+      font-weight: 800;
+      font-size: 0.72rem;
+      padding: 0.28rem 0.7rem;
+      border-radius: 40px;
+      white-space: nowrap;
     }
 
     /* ========== FULL-FUNNEL ========== */
@@ -1386,200 +1585,6 @@
       font-weight: 600;
     }
 
-    /* ========== INDUSTRIES ========== */
-    .industry-showcase {
-      display: grid;
-      grid-template-columns: 0.95fr 1.05fr;
-      gap: 2rem;
-      align-items: stretch;
-      margin-bottom: 1.75rem;
-    }
-
-    .industry-image-wrap {
-      position: relative;
-      border-radius: 20px;
-      overflow: hidden;
-      box-shadow: var(--shadow-lg);
-      border: 1px solid var(--line);
-      background: var(--card);
-      min-height: 390px;
-    }
-
-    .industry-image {
-      width: 100%;
-      height: 100%;
-      min-height: 390px;
-      object-fit: cover;
-      display: block;
-      transition: transform 0.5s ease;
-    }
-
-    .industry-image-wrap:hover .industry-image {
-      transform: scale(1.03);
-    }
-
-    .industry-image-badge {
-      position: absolute;
-      bottom: 1rem;
-      left: 1rem;
-      right: 1rem;
-      background: rgba(13, 43, 30, 0.92);
-      color: #fff;
-      padding: 0.9rem 1.1rem;
-      border-radius: 12px;
-      border: 1px solid rgba(232, 160, 32, 0.35);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.9rem;
-    }
-
-    .industry-image-badge strong {
-      display: block;
-      font-size: 0.95rem;
-      color: var(--marigold-light);
-      font-weight: 700;
-    }
-
-    .industry-image-badge span {
-      font-size: 0.78rem;
-      color: #c8d8cc;
-    }
-
-    .industry-image-badge .badge-pill {
-      background: var(--marigold);
-      color: var(--navy);
-      font-weight: 800;
-      font-size: 0.75rem;
-      padding: 0.3rem 0.75rem;
-      border-radius: 40px;
-      white-space: nowrap;
-    }
-
-    .industry-copy {
-      display: flex;
-      flex-direction: column;
-      gap: 0.9rem;
-    }
-
-    .industry-copy h3 {
-      font-size: 1.35rem;
-      font-weight: 800;
-      color: var(--navy);
-      line-height: 1.25;
-    }
-
-    .industry-copy p {
-      font-size: 0.94rem;
-      color: var(--muted);
-      line-height: 1.65;
-    }
-
-    .how-it-works-box {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      padding: 1.15rem 1.25rem;
-      box-shadow: var(--shadow-sm);
-      display: flex;
-      flex-direction: column;
-      gap: 0.75rem;
-      margin-top: 0.2rem;
-    }
-
-    .how-it-works-title {
-      font-size: 0.75rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--marigold-deep);
-      display: flex;
-      align-items: center;
-      gap: 0.4rem;
-    }
-
-    .how-it-works-title svg {
-      width: 14px;
-      height: 14px;
-    }
-
-    .how-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 0.55rem;
-    }
-
-    .how-list li {
-      display: flex;
-      align-items: flex-start;
-      gap: 0.6rem;
-      font-size: 0.87rem;
-      color: var(--ink-soft);
-      line-height: 1.5;
-    }
-
-    .how-list li .how-step {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 1.4rem;
-      height: 1.4rem;
-      border-radius: 50%;
-      background: var(--navy);
-      color: var(--marigold);
-      font-weight: 800;
-      font-size: 0.7rem;
-      flex-shrink: 0;
-      margin-top: 0.15rem;
-    }
-
-    .how-list li strong {
-      color: var(--navy);
-      font-weight: 700;
-    }
-
-    .industry-flow-svg-wrap {
-      background: var(--cream);
-      border: 1px dashed var(--line);
-      border-radius: var(--radius-sm);
-      padding: 0.75rem 0.65rem;
-      margin-top: 0.2rem;
-    }
-
-    .industry-flow-svg {
-      width: 100%;
-      height: auto;
-      display: block;
-    }
-
-    .industry-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.6rem;
-      margin-top: 0.4rem;
-    }
-
-    .industry-chip {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 40px;
-      padding: 0.5rem 1rem;
-      font-size: 0.85rem;
-      font-weight: 600;
-      color: var(--ink-soft);
-      display: inline-flex;
-      align-items: center;
-      gap: 0.4rem;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .industry-chip::before {
-      content: '◆';
-      font-size: 0.58rem;
-      color: var(--marigold);
-    }
-
     /* ========== AUDIT CTA ========== */
     .audit-band {
       background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%);
@@ -1827,8 +1832,7 @@
 
     /* ========== RESPONSIVE ========== */
     @media (max-width: 1080px) {
-      .services-grid,
-      .results-grid {
+      .services-grid {
         grid-template-columns: repeat(2, 1fr);
       }
     }
@@ -1838,27 +1842,23 @@
         grid-template-columns: repeat(2, 1fr);
       }
 
-      .industry-showcase,
-      .social-inner {
+      .social-inner,
+      .industry-intro,
+      .founding-grid {
         grid-template-columns: 1fr;
         gap: 1.75rem;
       }
 
-      .industry-image,
-      .industry-image-wrap {
-        min-height: 280px;
+      .founding-image-wrap {
+        min-height: 240px;
+      }
+
+      .founding-image {
+        min-height: 240px;
       }
 
       .pricing-grid {
-        grid-template-columns: 1fr;
-        max-width: 460px;
-        margin: 0 auto;
-      }
-
-      .testimonials-grid {
-        grid-template-columns: 1fr;
-        max-width: 560px;
-        margin: 0 auto;
+        grid-template-columns: repeat(2, 1fr);
       }
     }
 
@@ -1876,6 +1876,10 @@
       .audit-inner {
         grid-template-columns: 1fr;
         gap: 1.5rem;
+      }
+
+      .industry-detail-grid {
+        grid-template-columns: 1fr;
       }
     }
 
@@ -1895,7 +1899,7 @@
 
       .services-grid,
       .funnel-grid,
-      .results-grid {
+      .pricing-grid {
         grid-template-columns: 1fr;
       }
 
@@ -1914,18 +1918,11 @@
         border-radius: 16px;
       }
 
-      .industry-image-badge {
-        flex-direction: column;
-        align-items: flex-start;
-        padding: 0.8rem 0.9rem;
-      }
-
       .trust-strip-inner {
         justify-content: flex-start;
         gap: 1rem;
       }
 
-      /* Disable expensive blur on low-end mobile */
       .site-header {
         background: var(--cream);
       }
@@ -1964,6 +1961,12 @@
       h1 {
         font-size: 1.75rem;
       }
+
+      .founding-image-badge {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 0.75rem 0.85rem;
+      }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -1997,9 +2000,9 @@
       <nav aria-label="Primary">
         <ul class="nav-links">
           <li><a href="#services" data-i18n="nav_services">Services</a></li>
-          <li><a href="#social" data-i18n="nav_social">Social Media</a></li>
+          <li><a href="#industries" data-i18n="nav_industries">Industries</a></li>
           <li><a href="#pricing" data-i18n="nav_pricing">Pricing</a></li>
-          <li><a href="#results" data-i18n="nav_results">Results</a></li>
+          <li><a href="#social" data-i18n="nav_social">Social Media</a></li>
           <li><a href="#audit" class="nav-cta" data-i18n="nav_cta">Get started</a></li>
         </ul>
       </nav>
@@ -2015,11 +2018,11 @@
       <div class="trust-strip-inner">
         <span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-          <span data-i18n="trust_registered">Registered in Nepal</span>
+          <span data-i18n="trust_registered">Local team in Kathmandu</span>
         </span>
         <span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-          <span data-i18n="trust_pan">PAN/VAT invoice</span>
+          <span data-i18n="trust_pan">Transparent pricing in NPR</span>
         </span>
         <span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
@@ -2087,7 +2090,7 @@
             <span class="visual-badge" data-i18n="hero_badge">campaign snapshot</span>
           </div>
 
-          <svg class="visual-chart-svg" viewBox="0 0 400 150" role="img" aria-label="Bar chart showing growing campaign performance over five months">
+          <svg class="visual-chart-svg" viewBox="0 0 400 150" role="img" aria-label="Bar chart showing campaign performance targets over five months">
             <defs>
               <linearGradient id="barGrad" x1="0" y1="0" x2="0" y2="1">
                 <stop offset="0%" stop-color="#f5c45a"/>
@@ -2121,7 +2124,7 @@
 
           <div class="visual-stats">
             <div class="stat">
-              <div class="stat-label" data-i18n="stat_roas">Avg. ROAS</div>
+              <div class="stat-label" data-i18n="stat_roas">Target ROAS</div>
               <div class="stat-value">3.8<small>x</small></div>
             </div>
             <div class="stat">
@@ -2170,7 +2173,7 @@
             <li data-i18n="srv1_f3">Daily optimisation &amp; reporting</li>
           </ul>
           <div class="service-meta">
-            <span class="service-price"><span data-i18n="from">from</span> <span>₨ 15k</span> <span data-i18n="permo">/ mo</span></span>
+            <span class="service-price"><span data-i18n="from">from</span> <span>₨ 8k</span> <span data-i18n="permo">/ mo</span></span>
             <a href="#audit" class="service-link" data-i18n="get_audit">Get audit</a>
           </div>
         </article>
@@ -2190,7 +2193,7 @@
             <li data-i18n="srv2_f3">Reels, stories &amp; growth reports</li>
           </ul>
           <div class="service-meta">
-            <span class="service-price"><span data-i18n="from">from</span> <span>₨ 12k</span> <span data-i18n="permo">/ mo</span></span>
+            <span class="service-price"><span data-i18n="from">from</span> <span>₨ 7.5k</span> <span data-i18n="permo">/ mo</span></span>
             <a href="#social" class="service-link" data-i18n="see_details">See details</a>
           </div>
         </article>
@@ -2211,7 +2214,7 @@
             <li data-i18n="srv3_f3">Landing pages that convert</li>
           </ul>
           <div class="service-meta">
-            <span class="service-price"><span data-i18n="from">from</span> <span>₨ 35k</span></span>
+            <span class="service-price"><span data-i18n="from">from</span> <span>₨ 25k</span></span>
             <a href="#audit" class="service-link" data-i18n="get_audit">Get audit</a>
           </div>
         </article>
@@ -2232,9 +2235,251 @@
             <li data-i18n="srv4_f3">Lead alerts &amp; reminders</li>
           </ul>
           <div class="service-meta">
-            <span class="service-price"><span data-i18n="from">from</span> <span>₨ 10k</span> <span data-i18n="permo">/ mo</span></span>
+            <span class="service-price"><span data-i18n="from">from</span> <span>₨ 6k</span> <span data-i18n="permo">/ mo</span></span>
             <a href="#audit" class="service-link" data-i18n="get_audit">Get audit</a>
           </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== INDUSTRIES (STRONG FOCUS) ========== -->
+    <section id="industries" aria-labelledby="industries-title">
+      <div class="section-head">
+        <span class="section-label" data-i18n="ind_label">Industries we serve</span>
+        <h2 id="industries-title" data-i18n="ind_title">We know your industry — and exactly how to grow it.</h2>
+        <p class="section-desc" data-i18n="ind_desc">Digital marketing is not one-size-fits-all. A restaurant, a clinic, and an online store need completely different funnels. Here's how our services work in each field.</p>
+      </div>
+
+      <div class="industry-intro">
+        <div class="industry-intro-copy">
+          <h3 data-i18n="ind_intro_t">Built for Nepali businesses — from New Road shops to online brands.</h3>
+          <p data-i18n="ind_intro_d">We've studied how Nepali customers actually buy: they discover on Facebook and TikTok, ask questions on WhatsApp, and decide based on trust. Our campaigns are designed around that real behaviour — not generic templates.</p>
+          <p data-i18n="ind_intro_d2">Each industry gets its own funnel: the right ad creative, the right offer, the right landing page, and the right follow-up sequence.</p>
+        </div>
+        <div class="industry-intro-img-wrap">
+          <img
+            class="industry-intro-img"
+            src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=70"
+            alt="Nepali business owner reviewing digital marketing results on a tablet in a shop"
+            loading="lazy"
+            width="800"
+            height="600"
+          >
+        </div>
+      </div>
+
+      <div class="industry-detail-grid">
+        <article class="industry-detail-card">
+          <div class="industry-detail-head">
+            <span class="industry-detail-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                <polyline points="9 22 9 12 15 12 15 22"/>
+              </svg>
+            </span>
+            <h4 data-i18n="ind1_t">Retail &amp; Shops</h4>
+          </div>
+          <p data-i18n="ind1_d">Clothing stores, electronics shops, kirana stores, gift shops — we drive real walk-ins and phone orders from your local area and beyond.</p>
+          <div class="industry-how">
+            <div class="industry-how-title">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              <span data-i18n="how_title_generic">How our services work here</span>
+            </div>
+            <ul class="industry-how-list">
+              <li data-i18n="ind1_h1"><strong>Paid ads:</strong> Facebook &amp; Instagram ads targeting your ward/area + lookalike audiences of existing customers.</li>
+              <li data-i18n="ind1_h2"><strong>Social media:</strong> Product photos, festival offers (Dashain/Tihar), and daily stories showing new stock.</li>
+              <li data-i18n="ind1_h3"><strong>WhatsApp automation:</strong> Instant replies to "price kati?" questions + order confirmation flows.</li>
+            </ul>
+          </div>
+          <div class="industry-result" data-i18n="ind1_r">Typical target: 2–3× more daily enquiries</div>
+        </article>
+
+        <article class="industry-detail-card">
+          <div class="industry-detail-head">
+            <span class="industry-detail-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                <path d="M9 22V12h6v10"/>
+              </svg>
+            </span>
+            <h4 data-i18n="ind2_t">Clinics &amp; Wellness</h4>
+          </div>
+          <p data-i18n="ind2_d">Dental clinics, physiotherapy, ayurvedic centres, gyms, salons — we fill your appointment book with qualified local leads.</p>
+          <div class="industry-how">
+            <div class="industry-how-title">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              <span data-i18n="how_title_generic">How our services work here</span>
+            </div>
+            <ul class="industry-how-list">
+              <li data-i18n="ind2_h1"><strong>Paid ads:</strong> Lead-form ads with "Book appointment" button — collected straight into WhatsApp/CRM.</li>
+              <li data-i18n="ind2_h2"><strong>Social media:</strong> Before/after reels, doctor tips, patient testimonials, and health-awareness posts in Nepali.</li>
+              <li data-i18n="ind2_h3"><strong>WhatsApp automation:</strong> Instant booking reply, reminder 24h before, and no-show follow-up.</li>
+            </ul>
+          </div>
+          <div class="industry-result" data-i18n="ind2_r">Typical target: +45% appointment bookings</div>
+        </article>
+
+        <article class="industry-detail-card">
+          <div class="industry-detail-head">
+            <span class="industry-detail-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
+                <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
+                <line x1="6" y1="1" x2="6" y2="4"/>
+                <line x1="10" y1="1" x2="10" y2="4"/>
+                <line x1="14" y1="1" x2="14" y2="4"/>
+              </svg>
+            </span>
+            <h4 data-i18n="ind3_t">Restaurants &amp; Cafes</h4>
+          </div>
+          <p data-i18n="ind3_d">Cafes, momo shops, fine-dining, cloud kitchens — we turn your food into demand for weekend tables and takeaway orders.</p>
+          <div class="industry-how">
+            <div class="industry-how-title">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              <span data-i18n="how_title_generic">How our services work here</span>
+            </div>
+            <ul class="industry-how-list">
+              <li data-i18n="ind3_h1"><strong>Paid ads:</strong> Geo-targeted ads for 3–5 km radius + weekend offers &amp; event promotions.</li>
+              <li data-i18n="ind3_h2"><strong>Social media:</strong> Food reels, chef stories, customer tags, and festival menu announcements.</li>
+              <li data-i18n="ind3_h3"><strong>WhatsApp automation:</strong> Reservation confirmations + Google review requests after every order.</li>
+            </ul>
+          </div>
+          <div class="industry-result" data-i18n="ind3_r">Typical target: +60% weekend bookings</div>
+        </article>
+
+        <article class="industry-detail-card">
+          <div class="industry-detail-head">
+            <span class="industry-detail-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="9" cy="21" r="1"/>
+                <circle cx="20" cy="21" r="1"/>
+                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+              </svg>
+            </span>
+            <h4 data-i18n="ind4_t">E-commerce &amp; Products</h4>
+          </div>
+          <p data-i18n="ind4_d">Online stores, skincare brands, clothing labels, gadget sellers — we build a full sales engine that turns traffic into orders.</p>
+          <div class="industry-how">
+            <div class="industry-how-title">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              <span data-i18n="how_title_generic">How our services work here</span>
+            </div>
+            <ul class="industry-how-list">
+              <li data-i18n="ind4_h1"><strong>Paid ads:</strong> Dynamic product ads with catalogue retargeting + lookalike audiences from buyers.</li>
+              <li data-i18n="ind4_h2"><strong>Web + landing pages:</strong> Fast product pages with COD/online payment, reviews, and trust badges.</li>
+              <li data-i18n="ind4_h3"><strong>WhatsApp automation:</strong> Abandoned cart recovery, order tracking, and post-delivery review requests.</li>
+            </ul>
+          </div>
+          <div class="industry-result" data-i18n="ind4_r">Typical target: +38% cart recovery</div>
+        </article>
+      </div>
+
+      <div class="industry-list" role="list" aria-label="All industries we serve">
+        <span class="industry-chip" role="listitem" data-i18n="chip1">Retail &amp; Shops</span>
+        <span class="industry-chip" role="listitem" data-i18n="chip2">Hospitality &amp; Cafes</span>
+        <span class="industry-chip" role="listitem" data-i18n="chip3">Education &amp; Institutes</span>
+        <span class="industry-chip" role="listitem" data-i18n="chip4">Health &amp; Wellness</span>
+        <span class="industry-chip" role="listitem" data-i18n="chip5">Real Estate</span>
+        <span class="industry-chip" role="listitem" data-i18n="chip6">E-commerce</span>
+        <span class="industry-chip" role="listitem" data-i18n="chip7">Tech Startups</span>
+        <span class="industry-chip" role="listitem" data-i18n="chip8">Local Services</span>
+      </div>
+    </section>
+
+    <!-- ========== PRICING (6 TIERS) ========== -->
+    <section id="pricing" aria-labelledby="pricing-title">
+      <div class="section-head">
+        <span class="section-label" data-i18n="pricing_label">Transparent pricing · 6 options</span>
+        <h2 id="pricing-title" data-i18n="pricing_title">From starter to full enterprise — pick what fits.</h2>
+        <p class="section-desc" data-i18n="pricing_desc">All prices in NPR. Monthly billing. Cancel anytime — no lock-in. PAN/VAT invoice available on request.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <article class="pricing-card">
+          <span class="pricing-tier" data-i18n="tier1">Tier 1 · Starter</span>
+          <div class="pricing-name" data-i18n="pkg1_name">Just Ads</div>
+          <div class="pricing-price">₨ 8k <small data-i18n="permo2">/ month</small></div>
+          <p class="pricing-desc" data-i18n="pkg1_desc">For small shops testing digital ads for the first time.</p>
+          <ul class="pricing-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg1_f1">Facebook ad setup (1 campaign)</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg1_f2">Basic audience targeting</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg1_f3">Monthly performance report</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg1_f4">WhatsApp support</span></li>
+          </ul>
+          <a href="#audit" class="btn btn-ghost" data-i18n="pkg_cta1">Start with Ads</a>
+        </article>
+
+        <article class="pricing-card">
+          <span class="pricing-tier" data-i18n="tier2">Tier 2 · Social Lite</span>
+          <div class="pricing-name" data-i18n="pkg2_name">Social Lite</div>
+          <div class="pricing-price">₨ 12k <small data-i18n="permo2">/ month</small></div>
+          <p class="pricing-desc" data-i18n="pkg2_desc">For businesses that want an active page without full management.</p>
+          <ul class="pricing-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg2_f1">12 social posts / month</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg2_f2">Graphic design + captions</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg2_f3">Scheduling &amp; basic replies</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg2_f4">Monthly growth report</span></li>
+          </ul>
+          <a href="#audit" class="btn btn-ghost" data-i18n="pkg_cta2">Start Social Lite</a>
+        </article>
+
+        <article class="pricing-card popular">
+          <span class="pricing-ribbon" data-i18n="pkg_popular">Most popular</span>
+          <span class="pricing-tier" data-i18n="tier3">Tier 3 · Growth</span>
+          <div class="pricing-name" data-i18n="pkg3_name">Social + Ads</div>
+          <div class="pricing-price">₨ 25k <small data-i18n="permo2">/ month</small></div>
+          <p class="pricing-desc" data-i18n="pkg3_desc">For growing businesses that want consistent leads every month.</p>
+          <ul class="pricing-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg3_f1">20 social posts + 4 reels / month</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg3_f2">Facebook + Instagram ad management</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg3_f3">Daily comment &amp; DM replies</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg3_f4">Weekly reporting + dedicated manager</span></li>
+          </ul>
+          <a href="#audit" class="btn btn-primary" data-i18n="pkg_cta3">Choose Growth</a>
+        </article>
+
+        <article class="pricing-card">
+          <span class="pricing-tier" data-i18n="tier4">Tier 4 · Social Pro</span>
+          <div class="pricing-name" data-i18n="pkg4_name">Social Pro</div>
+          <div class="pricing-price">₨ 18k <small data-i18n="permo2">/ month</small></div>
+          <p class="pricing-desc" data-i18n="pkg4_desc">For brands that want a full daily social media presence with a dedicated manager.</p>
+          <ul class="pricing-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg4_f1">30 social posts + 6 reels / month</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg4_f2">Dedicated social media manager</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg4_f3">Nepali + English content (festival-focused)</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg4_f4">Daily community replies + growth report</span></li>
+          </ul>
+          <a href="#audit" class="btn btn-ghost" data-i18n="pkg_cta4">Choose Social Pro</a>
+        </article>
+
+        <article class="pricing-card">
+          <span class="pricing-tier" data-i18n="tier5">Tier 5 · Product Sales</span>
+          <div class="pricing-name" data-i18n="pkg5_name">Product Sales Engine</div>
+          <div class="pricing-price">₨ 45k+ <small data-i18n="permo2">/ month</small></div>
+          <p class="pricing-desc" data-i18n="pkg5_desc">For e-commerce brands and product launches that need a full sales system.</p>
+          <ul class="pricing-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg5_f1">Everything in Growth</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg5_f2">Landing page + product page optimization</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg5_f3">Cart recovery + post-purchase automation</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg5_f4">Daily tracking + dedicated creative team</span></li>
+          </ul>
+          <a href="#audit" class="btn btn-ghost" data-i18n="pkg_cta5">Plan my launch</a>
+        </article>
+
+        <article class="pricing-card preview">
+          <span class="pricing-ribbon" data-i18n="pkg_preview">Preview · Enterprise</span>
+          <span class="pricing-tier" data-i18n="tier6">Tier 6 · Full Suite</span>
+          <div class="pricing-name" data-i18n="pkg6_name">Full Growth Suite</div>
+          <div class="pricing-price">₨ 95k+ <small data-i18n="permo2">/ month</small></div>
+          <p class="pricing-desc" data-i18n="pkg6_desc">For established businesses &amp; multi-location brands that need everything handled end-to-end.</p>
+          <ul class="pricing-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg6_f1">Everything in Product Sales Engine</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg6_f2">Custom website + landing pages</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg6_f3">Full WhatsApp + CRM automation</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg6_f4">Multi-channel campaigns (Meta, Google, TikTok)</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg6_f5">Dedicated account team + weekly strategy calls</span></li>
+          </ul>
+          <a href="#audit" class="btn btn-primary" data-i18n="pkg_cta6">Talk to us about Full Suite</a>
         </article>
       </div>
     </section>
@@ -2402,182 +2647,45 @@
       </div>
     </section>
 
-    <!-- PRICING -->
-    <section id="pricing" aria-labelledby="pricing-title">
-      <div class="section-head">
-        <span class="section-label" data-i18n="pricing_label">Transparent pricing</span>
-        <h2 id="pricing-title" data-i18n="pricing_title">Simple packages. No hidden fees.</h2>
-        <p class="section-desc" data-i18n="pricing_desc">All prices in NPR. Monthly billing with PAN/VAT invoice. Cancel anytime — no lock-in.</p>
-      </div>
-
-      <div class="pricing-grid">
-        <article class="pricing-card">
-          <div class="pricing-name" data-i18n="pkg1_name">Starter</div>
-          <div class="pricing-price">₨ 15k <small data-i18n="permo2">/ month</small></div>
-          <p class="pricing-desc" data-i18n="pkg1_desc">For small shops &amp; new businesses getting online.</p>
-          <ul class="pricing-list">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg1_f1">12 social posts / month</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg1_f2">Basic Facebook ad setup</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg1_f3">Monthly performance report</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg1_f4">WhatsApp support</span></li>
-          </ul>
-          <a href="#audit" class="btn btn-ghost" data-i18n="pkg_cta">Start with Starter</a>
-        </article>
-
-        <article class="pricing-card popular">
-          <span class="pricing-ribbon" data-i18n="pkg_popular">Most popular</span>
-          <div class="pricing-name" data-i18n="pkg2_name">Growth</div>
-          <div class="pricing-price">₨ 35k <small data-i18n="permo2">/ month</small></div>
-          <p class="pricing-desc" data-i18n="pkg2_desc">For growing businesses that want consistent leads.</p>
-          <ul class="pricing-list">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg2_f1">30 social posts + Reels / month</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg2_f2">Facebook + Instagram + Google ads</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg2_f3">WhatsApp follow-up automation</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg2_f4">Dedicated manager + weekly report</span></li>
-          </ul>
-          <a href="#audit" class="btn btn-primary" data-i18n="pkg_cta2">Choose Growth</a>
-        </article>
-
-        <article class="pricing-card">
-          <div class="pricing-name" data-i18n="pkg3_name">Pro / Product Launch</div>
-          <div class="pricing-price">₨ 75k+ <small data-i18n="permo2">/ month</small></div>
-          <p class="pricing-desc" data-i18n="pkg3_desc">For e-commerce brands &amp; product launches that need full sales engines.</p>
-          <ul class="pricing-list">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg3_f1">Everything in Growth</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg3_f2">Landing pages &amp; sales funnel</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg3_f3">Cart recovery &amp; post-purchase flows</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span data-i18n="pkg3_f4">Dedicated creative team + daily tracking</span></li>
-          </ul>
-          <a href="#audit" class="btn btn-ghost" data-i18n="pkg_cta3">Plan my launch</a>
-        </article>
-      </div>
-    </section>
-
-    <!-- RESULTS BY INDUSTRY -->
-    <section id="results" aria-labelledby="results-title">
-      <div class="section-head">
-        <span class="section-label" data-i18n="results_label">Real results by industry</span>
-        <h2 id="results-title" data-i18n="results_title">What "growth" looks like in your business.</h2>
-        <p class="section-desc" data-i18n="results_desc">We don't talk in abstract metrics — here's what our work actually delivers for Nepali businesses like yours.</p>
-      </div>
-
-      <div class="results-grid">
-        <div class="result-card">
-          <div class="result-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
-              <polyline points="9 22 9 12 15 12 15 22"/>
-            </svg>
-          </div>
-          <h4 data-i18n="res1_t">Retail &amp; Shops</h4>
-          <p data-i18n="res1_d">More walk-ins and phone orders from your neighbourhood and beyond.</p>
-          <div class="result-metric" data-i18n="res1_m">2–3× more daily enquiries</div>
-        </div>
-
-        <div class="result-card">
-          <div class="result-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
-              <path d="M9 22V12h6v10"/>
-            </svg>
-          </div>
-          <h4 data-i18n="res2_t">Clinics &amp; Wellness</h4>
-          <p data-i18n="res2_d">More appointment bookings on WhatsApp and fewer no-shows.</p>
-          <div class="result-metric" data-i18n="res2_m">+45% appointment bookings</div>
-        </div>
-
-        <div class="result-card">
-          <div class="result-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
-              <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
-              <line x1="6" y1="1" x2="6" y2="4"/>
-              <line x1="10" y1="1" x2="10" y2="4"/>
-              <line x1="14" y1="1" x2="14" y2="4"/>
-            </svg>
-          </div>
-          <h4 data-i18n="res3_t">Restaurants &amp; Cafes</h4>
-          <p data-i18n="res3_d">More table reservations and takeaway orders through social media.</p>
-          <div class="result-metric" data-i18n="res3_m">+60% weekend bookings</div>
-        </div>
-
-        <div class="result-card">
-          <div class="result-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="9" cy="21" r="1"/>
-              <circle cx="20" cy="21" r="1"/>
-              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
-            </svg>
-          </div>
-          <h4 data-i18n="res4_t">E-commerce &amp; Products</h4>
-          <p data-i18n="res4_d">More online orders, fewer abandoned carts, and repeat customers.</p>
-          <div class="result-metric" data-i18n="res4_m">+38% cart recovery</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- TESTIMONIALS -->
+    <!-- FOUNDING CLIENT OFFER — WITH IMAGE ON RIGHT -->
     <section id="testimonials" aria-labelledby="testimonials-title">
       <div class="section-head">
-        <span class="section-label" data-i18n="test_label">Client stories</span>
-        <h2 id="testimonials-title" data-i18n="test_title">Trusted by Nepali businesses.</h2>
-        <p class="section-desc" data-i18n="test_desc">Real feedback from real clients — in their own words.</p>
+        <span class="section-label" data-i18n="test_label">Founding clients</span>
+        <h2 id="testimonials-title" data-i18n="test_title">Be one of our first 3 clients — get 50% off month one.</h2>
+        <p class="section-desc" data-i18n="test_desc">We're onboarding a small number of Nepali businesses right now. You get a dedicated manager, full reporting, and a discounted first month — in exchange for honest feedback and a case study later.</p>
       </div>
 
-      <div class="testimonials-grid">
-        <article class="testimonial-card">
-          <div class="testimonial-stars" aria-label="5 out of 5 stars">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-          </div>
-          <p class="testimonial-quote" data-i18n="t1_quote">"Mero shop ko sales almost double bhayo! Ankur team le Facebook ads ra WhatsApp follow-up ramrari handle garyo."</p>
-          <div class="testimonial-person">
-            <span class="testimonial-avatar" aria-hidden="true">RS</span>
-            <div>
-              <div class="testimonial-name" data-i18n="t1_name">Ramesh Shrestha</div>
-              <div class="testimonial-role" data-i18n="t1_role">Clothing store, New Road</div>
-            </div>
-          </div>
-        </article>
+      <div class="founding-grid">
+        <!-- Left: offer details -->
+        <div class="founding-wrap">
+          <p data-i18n="founding_offer">What's included: 12–30 social posts/month, ad campaign setup, WhatsApp follow-up flow, weekly reporting, and a dedicated manager. <strong>Starts at ₨ 7,500 for month one.</strong></p>
+          <ul class="founding-list">
+            <li data-i18n="founding_f1">50% off your first month</li>
+            <li data-i18n="founding_f2">Dedicated manager + weekly reporting</li>
+            <li data-i18n="founding_f3">Direct WhatsApp access to your manager</li>
+            <li data-i18n="founding_f4">Cancel anytime — no lock-in</li>
+          </ul>
+          <a href="#audit" class="btn btn-primary" data-i18n="founding_cta">Claim founding client spot →</a>
+        </div>
 
-        <article class="testimonial-card">
-          <div class="testimonial-stars" aria-label="5 out of 5 stars">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-          </div>
-          <p class="testimonial-quote" data-i18n="t2_quote">"Social media page was dead before. Now we get 15–20 appointment enquiries every week on WhatsApp. Worth every rupee."</p>
-          <div class="testimonial-person">
-            <span class="testimonial-avatar" aria-hidden="true">PM</span>
+        <!-- Right: visual image card -->
+        <div class="founding-image-wrap">
+          <img
+            class="founding-image"
+            src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=70"
+            alt="Nepali marketing team collaborating with a business owner around a laptop"
+            loading="lazy"
+            width="900"
+            height="700"
+          >
+          <div class="founding-image-badge">
             <div>
-              <div class="testimonial-name" data-i18n="t2_name">Dr. Prakash Maharjan</div>
-              <div class="testimonial-role" data-i18n="t2_role">Dental clinic, Lalitpur</div>
+              <strong data-i18n="founding_badge_t">Only 3 spots available</strong>
+              <span data-i18n="founding_badge_d">Onboarding founders now · starts this month</span>
             </div>
+            <span class="badge-pill" data-i18n="founding_badge_p">50% off</span>
           </div>
-        </article>
-
-        <article class="testimonial-card">
-          <div class="testimonial-stars" aria-label="5 out of 5 stars">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-          </div>
-          <p class="testimonial-quote" data-i18n="t3_quote">"Product launch ko time ma they handled everything — ads, landing page, cart recovery. We sold out in 10 days."</p>
-          <div class="testimonial-person">
-            <span class="testimonial-avatar" aria-hidden="true">SK</span>
-            <div>
-              <div class="testimonial-name" data-i18n="t3_name">Sneha Karki</div>
-              <div class="testimonial-role" data-i18n="t3_role">Skincare brand, Kathmandu</div>
-            </div>
-          </div>
-        </article>
+        </div>
       </div>
     </section>
 
@@ -2765,10 +2873,10 @@
                 <line x1="12" y1="20" x2="12" y2="4"/>
                 <line x1="6" y1="20" x2="6" y2="14"/>
               </svg>
-              <span data-i18n="sales_chart_title">typical product campaign results</span>
+              <span data-i18n="sales_chart_title">typical product campaign targets</span>
             </div>
 
-            <svg class="sales-chart-svg" viewBox="0 0 360 110" role="img" aria-label="Line chart showing sales growing over five weeks">
+            <svg class="sales-chart-svg" viewBox="0 0 360 110" role="img" aria-label="Line chart showing target sales growth over five weeks">
               <defs>
                 <linearGradient id="salesArea" x1="0" y1="0" x2="0" y2="1">
                   <stop offset="0%" stop-color="#f5c45a" stop-opacity="0.45"/>
@@ -2798,11 +2906,11 @@
 
             <div class="sales-metrics">
               <div class="sales-metric">
-                <div class="m-label" data-i18n="sm1_l">Sales lift</div>
+                <div class="m-label" data-i18n="sm1_l">Sales lift target</div>
                 <div class="m-value">+215<small>%</small></div>
               </div>
               <div class="sales-metric">
-                <div class="m-label" data-i18n="sm2_l">ROAS</div>
+                <div class="m-label" data-i18n="sm2_l">Target ROAS</div>
                 <div class="m-value">4.2<small>x</small></div>
               </div>
               <div class="sales-metric">
@@ -2816,103 +2924,6 @@
             </div>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- INDUSTRIES -->
-    <section id="industries" aria-labelledby="industries-title">
-      <div class="section-head">
-        <span class="section-label" data-i18n="ind_label">Who we help</span>
-        <h2 id="industries-title" data-i18n="ind_title">Industries we know inside out.</h2>
-        <p class="section-desc" data-i18n="ind_desc">We've worked with businesses across Nepal — from family-run shops to fast-scaling startups. Here's exactly how digital marketing drives growth in your field.</p>
-      </div>
-
-      <div class="industry-showcase">
-        <div class="industry-image-wrap">
-          <img
-            class="industry-image"
-            src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=70"
-            alt="Nepali business owner reviewing digital marketing results on a tablet in a shop"
-            loading="lazy"
-            width="800"
-            height="600"
-          >
-          <div class="industry-image-badge">
-            <div>
-              <strong data-i18n="ind_badge_t">3.8× average return</strong>
-              <span data-i18n="ind_badge_d">across retail, services &amp; e-commerce clients in Nepal</span>
-            </div>
-            <span class="badge-pill" data-i18n="ind_badge_p">local expertise</span>
-          </div>
-        </div>
-
-        <div class="industry-copy">
-          <h3 data-i18n="ind_copy_t">From first click to repeat customer — tailored to your industry.</h3>
-          <p data-i18n="ind_copy_d">Every industry has its own buying journey. A restaurant needs footfall and reservations; an e-commerce brand needs product sales and cart recovery; a clinic needs qualified appointment leads. We adapt the funnel to match how your customers actually decide.</p>
-
-          <div class="how-it-works-box">
-            <div class="how-it-works-title">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
-              </svg>
-              <span data-i18n="how_title">How it works in your field</span>
-            </div>
-            <ul class="how-list">
-              <li>
-                <span class="how-step">1</span>
-                <div><strong data-i18n="how1_b">Research &amp; targeting:</strong> <span data-i18n="how1_d">We study your local audience, competitors, and buying triggers, then build ad audiences that match your ideal customer.</span></div>
-              </li>
-              <li>
-                <span class="how-step">2</span>
-                <div><strong data-i18n="how2_b">Industry-specific funnel:</strong> <span data-i18n="how2_d">Landing pages, offers, and ad creatives are tailored to your niche — product showcases for retail, booking forms for services, catalogs for e-commerce.</span></div>
-              </li>
-              <li>
-                <span class="how-step">3</span>
-                <div><strong data-i18n="how3_b">Automated follow-up &amp; scaling:</strong> <span data-i18n="how3_d">WhatsApp/email sequences nurture leads, while daily optimisation shifts budget to what's driving real sales and bookings.</span></div>
-              </li>
-            </ul>
-
-            <div class="industry-flow-svg-wrap">
-              <svg class="industry-flow-svg" viewBox="0 0 460 70" role="img" aria-label="Three-step industry marketing flow: Audience research, tailored funnel, and automated scaling">
-                <defs>
-                  <marker id="miniArrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
-                    <polygon points="0 0, 7 3.5, 0 7" fill="#e8a020"/>
-                  </marker>
-                </defs>
-
-                <rect x="5" y="15" width="130" height="40" rx="20" fill="#ffffff" stroke="#c9d2e3"/>
-                <circle cx="27" cy="35" r="11" fill="#0d2b1e"/>
-                <text x="27" y="39" text-anchor="middle" font-size="10" font-weight="800" fill="#f5c45a">1</text>
-                <text x="85" y="39" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d2b1e">Audience Research</text>
-
-                <line x1="140" y1="35" x2="160" y2="35" stroke="#e8a020" stroke-width="2" marker-end="url(#miniArrow)"/>
-
-                <rect x="165" y="15" width="130" height="40" rx="20" fill="#ffffff" stroke="#c9d2e3"/>
-                <circle cx="187" cy="35" r="11" fill="#0d2b1e"/>
-                <text x="187" y="39" text-anchor="middle" font-size="10" font-weight="800" fill="#f5c45a">2</text>
-                <text x="242" y="39" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d2b1e">Tailored Funnel</text>
-
-                <line x1="300" y1="35" x2="320" y2="35" stroke="#e8a020" stroke-width="2" marker-end="url(#miniArrow)"/>
-
-                <rect x="325" y="15" width="130" height="40" rx="20" fill="#e8a020"/>
-                <circle cx="347" cy="35" r="11" fill="#0d2b1e"/>
-                <text x="347" y="39" text-anchor="middle" font-size="10" font-weight="800" fill="#f5c45a">3</text>
-                <text x="402" y="39" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d2b1e">Auto Scaling</text>
-              </svg>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="industry-list" role="list" aria-label="Industries we serve">
-        <span class="industry-chip" role="listitem" data-i18n="chip1">Retail &amp; Shops</span>
-        <span class="industry-chip" role="listitem" data-i18n="chip2">Hospitality &amp; Cafes</span>
-        <span class="industry-chip" role="listitem" data-i18n="chip3">Education &amp; Institutes</span>
-        <span class="industry-chip" role="listitem" data-i18n="chip4">Health &amp; Wellness</span>
-        <span class="industry-chip" role="listitem" data-i18n="chip5">Real Estate</span>
-        <span class="industry-chip" role="listitem" data-i18n="chip6">E-commerce</span>
-        <span class="industry-chip" role="listitem" data-i18n="chip7">Tech Startups</span>
-        <span class="industry-chip" role="listitem" data-i18n="chip8">Local Services</span>
       </div>
     </section>
 
@@ -2981,13 +2992,13 @@
       <span class="footer-brand">ankur</span>
       <ul class="footer-links">
         <li><a href="#services" data-i18n="nav_services">Services</a></li>
-        <li><a href="#social" data-i18n="nav_social">Social Media</a></li>
+        <li><a href="#industries" data-i18n="nav_industries">Industries</a></li>
         <li><a href="#pricing" data-i18n="nav_pricing">Pricing</a></li>
-        <li><a href="#results" data-i18n="nav_results">Results</a></li>
+        <li><a href="#social" data-i18n="nav_social">Social Media</a></li>
         <li><a href="#audit" data-i18n="nav_cta">Get started</a></li>
       </ul>
       <span data-i18n="footer_loc">Kathmandu, Nepal · hello@ankur.agency</span>
-      <div class="footer-legal" data-i18n="footer_legal">© 2025 Ankur Digital. Registered in Nepal · PAN/VAT invoice available · Monthly billing · No long-term lock-in.</div>
+      <div class="footer-legal" data-i18n="footer_legal">© 2025 Ankur Digital · Kathmandu, Nepal · PAN/VAT invoice available on request · Monthly billing · No long-term lock-in.</div>
     </div>
   </footer>
 
@@ -3000,16 +3011,15 @@
   </a>
 
   <script>
-    // Minimal English/Nepali toggle — translates key UI strings
     (function () {
       var ne = {
         nav_services: 'सेवाहरू',
-        nav_social: 'सोसल मिडिया',
+        nav_industries: 'उद्योगहरू',
         nav_pricing: 'मूल्य',
-        nav_results: 'नतिजा',
+        nav_social: 'सोसल मिडिया',
         nav_cta: 'सुरु गर्नुहोस्',
-        trust_registered: 'नेपालमा दर्ता',
-        trust_pan: 'PAN/VAT बिल',
+        trust_registered: 'काठमाडौंमा स्थानीय टिम',
+        trust_pan: 'NPR मा पारदर्शी मूल्य',
         trust_monthly: 'मासिक बिलिङ',
         trust_nolock: 'लामो सम्झौता छैन',
         trust_team: 'टिम, फ्रिलान्सर होइन',
@@ -3023,7 +3033,7 @@
         hero_trust2: 'नेपाली + अंग्रेजी कन्टेन्ट',
         hero_trust3: 'समर्पित म्यानेजर',
         hero_badge: 'क्याम्पेन स्न्यापसट',
-        stat_roas: 'औसत ROAS',
+        stat_roas: 'लक्षित ROAS',
         stat_leads: 'लीड / महिना',
         stat_cost: 'लागत / लीड',
         stat_social: 'सोसल इन्गेजमेन्ट',
@@ -3056,6 +3066,99 @@
         get_audit: 'अडिट लिनुहोस्',
         see_details: 'विवरण हेर्नुहोस्',
         popular: 'लोकप्रिय',
+        ind_label: 'हामीले सेवा गर्ने उद्योगहरू',
+        ind_title: 'हामी तपाईंको उद्योग जान्छौं — र यसलाई कसरी बढाउने भनेर।',
+        ind_desc: 'डिजिटल मार्केटिङ सबैका लागि एउटै हुँदैन। रेस्टुरेन्ट, क्लिनिक र अनलाइन स्टोरलाई फरक-फरक फनल चाहिन्छ। हरेक क्षेत्रमा हाम्रा सेवा कसरी काम गर्छ, यहाँ हेर्नुहोस्।',
+        ind_intro_t: 'नेपाली व्यवसायका लागि बनेको — न्यू रोडका पसलदेखि अनलाइन ब्रान्डसम्म।',
+        ind_intro_d: 'हामीले नेपाली ग्राहकले कसरी खरिद गर्छ भनेर अध्ययन गरेका छौं: उनीहरू Facebook र TikTok मा फेला पार्छन्, WhatsApp मा सोध्छन्, र भरोसामा निर्णय गर्छन्। हाम्रा क्याम्पेन यही वास्तविक व्यवहारमा आधारित छन्।',
+        ind_intro_d2: 'हरेक उद्योगलाई आफ्नै फनल मिल्छ: सही विज्ञापन क्रिएटिभ, सही अफर, सही ल्यान्डिङ पेज र सही फलोअप अनुक्रम।',
+        ind1_t: 'रिटेल र पसल',
+        ind1_d: 'कपडा पसल, इलेक्ट्रोनिक्स, किराना, गिफ्ट पसल — हामी तपाईंको क्षेत्र र बाहिरबाट वास्तविक वाक-इन र फोन अर्डर ल्याउँछौं।',
+        ind1_h1: '<strong>पेड विज्ञापन:</strong> तपाईंको वार्ड/क्षेत्र लक्षित Facebook र Instagram विज्ञापन + पुराना ग्राहकको लुकअलाइक।',
+        ind1_h2: '<strong>सोसल मिडिया:</strong> प्रोडक्ट फोटो, चाडपर्व अफर (दशैं/तिहार), र नयाँ स्टक देखाउने दैनिक स्टोरी।',
+        ind1_h3: '<strong>WhatsApp अटोमेसन:</strong> "मूल्य कति?" प्रश्नको तुरुन्त जवाफ + अर्डर कन्फर्मेसन फ्लो।',
+        ind1_r: 'सामान्य लक्ष्य: २–३× धेरै दैनिक सोधपुछ',
+        ind2_t: 'क्लिनिक र वेलनेस',
+        ind2_d: 'डेन्टल क्लिनिक, फिजियोथेरापी, आयुर्वेदिक केन्द्र, जिम, सैलुन — हामी तपाईंको अपोइन्टमेन्ट बुक योग्य स्थानीय लीडले भर्छौं।',
+        ind2_h1: '<strong>पेड विज्ञापन:</strong> "अपोइन्टमेन्ट बुक गर्नुहोस्" बटनसहित लीड-फर्म विज्ञापन — सिधै WhatsApp/CRM मा।',
+        ind2_h2: '<strong>सोसल मिडिया:</strong> अगाडि/पछाडि Reels, डाक्टरका टिप्स, बिरामीका प्रतिक्रिया र नेपालीमा स्वास्थ्य सचेतना पोस्ट।',
+        ind2_h3: '<strong>WhatsApp अटोमेसन:</strong> तुरुन्त बुकिङ जवाफ, २४ घण्टा अगाडि रिमाइन्डर, र नो-शो फलोअप।',
+        ind2_r: 'सामान्य लक्ष्य: +४५% अपोइन्टमेन्ट बुकिङ',
+        ind3_t: 'रेस्टुरेन्ट र क्याफे',
+        ind3_d: 'क्याफे, मम पसल, फाइन-डाइनिङ, क्लाउड किचन — हामी तपाईंको खानालाई वीकेन्ड टेबल र टेकअवे अर्डरको मागमा बदल्छौं।',
+        ind3_h1: '<strong>पेड विज्ञापन:</strong> ३–५ किमी दायरामा जियो-टार्गेटेड विज्ञापन + वीकेन्ड अफर र इभेन्ट प्रमोसन।',
+        ind3_h2: '<strong>सोसल मिडिया:</strong> फुड Reels, शेफका कथा, ग्राहक ट्याग, र चाडपर्व मेनु घोषणा।',
+        ind3_h3: '<strong>WhatsApp अटोमेसन:</strong> रिजर्भेसन कन्फर्मेसन + हरेक अर्डरपछि Google रिभ्यु अनुरोध।',
+        ind3_r: 'सामान्य लक्ष्य: +६०% वीकेन्ड बुकिङ',
+        ind4_t: 'ई-कमर्स र प्रोडक्ट',
+        ind4_d: 'अनलाइन स्टोर, स्किनकेयर ब्रान्ड, कपडा लेबल, गेजेट बिक्रेता — हामी ट्राफिकलाई अर्डरमा बदल्ने पूर्ण सेल्स इन्जिन बनाउँछौं।',
+        ind4_h1: '<strong>पेड विज्ञापन:</strong> डायनामिक प्रोडक्ट विज्ञापन, क्याटलग रिटार्गेटिङ + खरिदारको लुकअलाइक।',
+        ind4_h2: '<strong>वेब + ल्यान्डिङ पेज:</strong> COD/अनलाइन भुक्तानी, रिभ्यु र ट्रस्ट ब्याजसहित छिटो प्रोडक्ट पेज।',
+        ind4_h3: '<strong>WhatsApp अटोमेसन:</strong> छोडिएको कार्ट रिकभरी, अर्डर ट्र्याकिङ, र डेलिभरीपछि रिभ्यु अनुरोध।',
+        ind4_r: 'सामान्य लक्ष्य: +३८% कार्ट रिकभरी',
+        how_title_generic: 'यहाँ हाम्रा सेवा कसरी काम गर्छन्',
+        chip1: 'रिटेल र पसल',
+        chip2: 'हस्पिटालिटी र क्याफे',
+        chip3: 'शिक्षा र संस्थान',
+        chip4: 'स्वास्थ्य र वेलनेस',
+        chip5: 'रियल इस्टेट',
+        chip6: 'ई-कमर्स',
+        chip7: 'टेक स्टार्टअप',
+        chip8: 'स्थानीय सेवा',
+        pricing_label: 'पारदर्शी मूल्य · ६ विकल्प',
+        pricing_title: 'स्टार्टरदेखि पूर्ण इन्टरप्राइजसम्म — मिल्ने छान्नुहोस्।',
+        pricing_desc: 'सबै मूल्य NPR मा। मासिक बिलिङ। कहिले पनि रद्द गर्न सकिन्छ। अनुरोधमा PAN/VAT बिल।',
+        tier1: 'टियर १ · स्टार्टर',
+        tier2: 'टियर २ · सोसल लाइट',
+        tier3: 'टियर ३ · ग्रोथ',
+        tier4: 'टियर ४ · सोसल प्रो',
+        tier5: 'टियर ५ · प्रोडक्ट सेल्स',
+        tier6: 'टियर ६ · फुल सुइट',
+        pkg1_name: 'जस्ट एड्स',
+        pkg1_desc: 'पहिलो पटक डिजिटल विज्ञापन प्रयास गर्ने साना पसलका लागि।',
+        pkg1_f1: 'Facebook विज्ञापन सेटअप (१ क्याम्पेन)',
+        pkg1_f2: 'आधारभूत दर्शक लक्ष्यीकरण',
+        pkg1_f3: 'मासिक प्रदर्शन रिपोर्ट',
+        pkg1_f4: 'WhatsApp सपोर्ट',
+        pkg_cta1: 'एड्सबाट सुरु गर्नुहोस्',
+        pkg2_name: 'सोसल लाइट',
+        pkg2_desc: 'पूर्ण म्यानेजमेन्ट बिना सक्रिय पेज चाहने व्यवसायका लागि।',
+        pkg2_f1: '१२ सोसल पोस्ट / महिना',
+        pkg2_f2: 'ग्राफिक डिजाइन + क्याप्सन',
+        pkg2_f3: 'शेड्युलिङ र आधारभूत जवाफ',
+        pkg2_f4: 'मासिक ग्रोथ रिपोर्ट',
+        pkg_cta2: 'सोसल लाइट सुरु गर्नुहोस्',
+        pkg3_name: 'सोसल + एड्स',
+        pkg3_desc: 'हरेक महिना निरन्तर लीड चाहने बढ्दो व्यवसायका लागि।',
+        pkg3_f1: '२० सोसल पोस्ट + ४ Reels / महिना',
+        pkg3_f2: 'Facebook + Instagram विज्ञापन व्यवस्थापन',
+        pkg3_f3: 'दैनिक कमेन्ट र DM जवाफ',
+        pkg3_f4: 'साप्ताहिक रिपोर्टिङ + समर्पित म्यानेजर',
+        pkg_cta3: 'ग्रोथ छान्नुहोस्',
+        pkg4_name: 'सोसल प्रो',
+        pkg4_desc: 'समर्पित म्यानेजरसहित दैनिक सोसल मिडिया उपस्थिति चाहने ब्रान्डका लागि।',
+        pkg4_f1: '३० सोसल पोस्ट + ६ Reels / महिना',
+        pkg4_f2: 'समर्पित सोसल मिडिया म्यानेजर',
+        pkg4_f3: 'नेपाली + अंग्रेजी कन्टेन्ट (चाडपर्व केन्द्रित)',
+        pkg4_f4: 'दैनिक कम्युनिटी जवाफ + ग्रोथ रिपोर्ट',
+        pkg_cta4: 'सोसल प्रो छान्नुहोस्',
+        pkg5_name: 'प्रोडक्ट सेल्स इन्जिन',
+        pkg5_desc: 'पूर्ण सेल्स सिस्टम चाहने ई-कमर्स ब्रान्ड र प्रोडक्ट लन्चका लागि।',
+        pkg5_f1: 'ग्रोथमा भएको सबै',
+        pkg5_f2: 'ल्यान्डिङ पेज + प्रोडक्ट पेज अप्टिमाइजेसन',
+        pkg5_f3: 'कार्ट रिकभरी + पोस्ट-पर्चेज अटोमेसन',
+        pkg5_f4: 'दैनिक ट्र्याकिङ + समर्पित क्रिएटिभ टिम',
+        pkg_cta5: 'मेरो लन्च प्लान गर्नुहोस्',
+        pkg6_name: 'फुल ग्रोथ सुइट',
+        pkg6_desc: 'स्थापित व्यवसाय र बहु-स्थान ब्रान्डका लागि सबै कुरा सुरुदेखि अन्त्यसम्म ह्यान्डल।',
+        pkg6_f1: 'प्रोडक्ट सेल्स इन्जिनमा भएको सबै',
+        pkg6_f2: 'कस्टम वेबसाइट + ल्यान्डिङ पेज',
+        pkg6_f3: 'पूर्ण WhatsApp + CRM अटोमेसन',
+        pkg6_f4: 'बहु-च्यानल क्याम्पेन (Meta, Google, TikTok)',
+        pkg6_f5: 'समर्पित एकाउन्ट टिम + साप्ताहिक रणनीति कल',
+        pkg_cta6: 'फुल सुइटबारे कुरा गर्नुहोस्',
+        pkg_popular: 'सबैभन्दा लोकप्रिय',
+        pkg_preview: 'प्रिभ्यू · इन्टरप्राइज',
         social_label: 'समर्पित सोसल मिडिया म्यानेजर',
         social_title: 'हामी तपाईंको सोसल मिडिया पनि चलाउँछौं — इन-हाउस टिम जस्तै।',
         social_desc: 'तपाईंको ब्रान्डलाई निरन्तरता, रचनात्मकता र वास्तविक इन्गेजमेन्ट चाहिन्छ। हाम्रो म्यानेजरले योजना, कन्टेन्ट, पोस्ट र रिप्लाई गर्छ।',
@@ -3071,58 +3174,18 @@
         ss1: 'पोस्ट / महिना',
         ss2: 'जवाफ समय',
         ss3: 'समर्पित म्यानेजर',
-        pricing_label: 'पारदर्शी मूल्य',
-        pricing_title: 'सरल प्याकेज। लुकेको शुल्क छैन।',
-        pricing_desc: 'सबै मूल्य NPR मा। मासिक बिलिङ, PAN/VAT बिल। कहिले पनि रद्द गर्न सकिन्छ।',
-        pkg1_name: 'स्टार्टर',
-        pkg1_desc: 'साना पसल र नयाँ व्यवसायका लागि।',
-        pkg1_f1: '१२ सोसल पोस्ट / महिना',
-        pkg1_f2: 'आधारभूत Facebook विज्ञापन सेटअप',
-        pkg1_f3: 'मासिक प्रदर्शन रिपोर्ट',
-        pkg1_f4: 'WhatsApp सपोर्ट',
-        pkg2_name: 'ग्रोथ',
-        pkg2_desc: 'निरन्तर लीड चाहने बढ्दो व्यवसायका लागि।',
-        pkg2_f1: '३० सोसल पोस्ट + Reels / महिना',
-        pkg2_f2: 'Facebook + Instagram + Google विज्ञापन',
-        pkg2_f3: 'WhatsApp फलोअप अटोमेसन',
-        pkg2_f4: 'समर्पित म्यानेजर + साप्ताहिक रिपोर्ट',
-        pkg3_name: 'प्रो / प्रोडक्ट लन्च',
-        pkg3_desc: 'ई-कमर्स र प्रोडक्ट लन्चका लागि पूर्ण सेल्स इन्जिन।',
-        pkg3_f1: 'ग्रोथमा भएको सबै',
-        pkg3_f2: 'ल्यान्डिङ पेज र सेल्स फनल',
-        pkg3_f3: 'कार्ट रिकभरी र पोस्ट-पर्चेज फ्लो',
-        pkg3_f4: 'समर्पित क्रिएटिभ टिम + दैनिक ट्र्याकिङ',
-        pkg_cta: 'स्टार्टरबाट सुरु गर्नुहोस्',
-        pkg_cta2: 'ग्रोथ छान्नुहोस्',
-        pkg_cta3: 'लन्च प्लान गर्नुहोस्',
-        pkg_popular: 'सबैभन्दा लोकप्रिय',
-        results_label: 'उद्योग अनुसार वास्तविक नतिजा',
-        results_title: 'तपाईंको व्यवसायमा "ग्रोथ" कस्तो देखिन्छ।',
-        results_desc: 'हामी अमूर्त मेट्रिकमा कुरा गर्दैनौं — नेपाली व्यवसायका लागि हाम्रो कामले के दिन्छ, यहाँ छ।',
-        res1_t: 'रिटेल र पसल',
-        res1_d: 'छिमेक र बाहिरबाट धेरै वाक-इन र फोन अर्डर।',
-        res1_m: '२–३× धेरै दैनिक सोधपुछ',
-        res2_t: 'क्लिनिक र वेलनेस',
-        res2_d: 'WhatsApp मा धेरै अपोइन्टमेन्ट बुकिङ, कम नो-शो।',
-        res2_m: '+४५% अपोइन्टमेन्ट बुकिङ',
-        res3_t: 'रेस्टुरेन्ट र क्याफे',
-        res3_d: 'सोसल मिडियाबाट धेरै टेबल बुकिङ र टेकअवे अर्डर।',
-        res3_m: '+६०% वीकेन्ड बुकिङ',
-        res4_t: 'ई-कमर्स र प्रोडक्ट',
-        res4_d: 'धेरै अनलाइन अर्डर, कम कार्ट छोड्ने, दोहोरिने ग्राहक।',
-        res4_m: '+३८% कार्ट रिकभरी',
-        test_label: 'ग्राहकका कथा',
-        test_title: 'नेपाली व्यवसायको भरोसा।',
-        test_desc: 'वास्तविक ग्राहकको प्रतिक्रिया — उनीहरूकै शब्दमा।',
-        t1_quote: '"मेरो पसलको सेल्स लगभग दोब्बर भयो! Ankur टिमले Facebook विज्ञापन र WhatsApp फलोअप राम्ररी ह्यान्डल गर्‍यो।"',
-        t1_name: 'रमेश श्रेष्ठ',
-        t1_role: 'कपडा पसल, न्यू रोड',
-        t2_quote: '"सोसल मिडिया पेज मरेको थियो। अहिले हरेक हप्ता १५–२० अपोइन्टमेन्ट सोधपुछ WhatsApp मा आउँछ।"',
-        t2_name: 'डा. प्रकाश महर्जन',
-        t2_role: 'डेन्टल क्लिनिक, ललितपुर',
-        t3_quote: '"प्रोडक्ट लन्चको समयमा उनीहरूले सबै ह्यान्डल गरे — विज्ञापन, ल्यान्डिङ पेज, कार्ट रिकभरी। १० दिनमा सबै बिक्यो।"',
-        t3_name: 'स्नेहा कार्की',
-        t3_role: 'स्किनकेयर ब्रान्ड, काठमाडौं',
+        test_label: 'फाउन्डिङ क्लाइन्ट',
+        test_title: 'हाम्रो पहिलो ३ ग्राहकमध्ये एक बन्नुहोस् — पहिलो महिनामा ५०% छूट।',
+        test_desc: 'हामी अहिले केही नेपाली व्यवसायलाई अनबोर्ड गर्दैछौं। तपाईंले समर्पित म्यानेजर, पूर्ण रिपोर्टिङ र पहिलो महिनामा छूट पाउनुहुन्छ — बदलामा इमानदार फिडब्याक र पछि केस स्टडी।',
+        founding_offer: 'समावेश: १२–३० सोसल पोस्ट/महिना, विज्ञापन क्याम्पेन सेटअप, WhatsApp फलोअप फ्लो, साप्ताहिक रिपोर्टिङ र समर्पित म्यानेजर। <strong>पहिलो महिना ₨ ७,५०० देखि सुरु।</strong>',
+        founding_f1: 'पहिलो महिनामा ५०% छूट',
+        founding_f2: 'समर्पित म्यानेजर + साप्ताहिक रिपोर्टिङ',
+        founding_f3: 'म्यानेजरसँग सिधा WhatsApp पहुँच',
+        founding_f4: 'कहिले पनि रद्द गर्न सकिन्छ — लक-इन छैन',
+        founding_cta: 'फाउन्डिङ क्लाइन्ट स्पट लिनुहोस् →',
+        founding_badge_t: 'केवल ३ स्पट उपलब्ध',
+        founding_badge_d: 'अहिले फाउन्डर अनबोर्डिङ · यही महिना सुरु',
+        founding_badge_p: '५०% छूट',
         funnel_label: 'यो कसरी काम गर्छ',
         funnel_title: 'पूर्ण फनल सिस्टम, चरणबद्ध रूपमा।',
         funnel_desc: 'हाम्रो हरेक क्याम्पेन एउटै प्रमाणित चार-चरण प्रक्रियामा चल्छ — पहिलो क्लिकदेखि दोहोरिने खरिदसम्म।',
@@ -3144,34 +3207,11 @@
         sales_f5: 'दैनिक प्रदर्शन ट्र्याकिङ र स्केलिङ',
         sales_cta1: 'मेरो प्रोडक्ट लन्च प्लान गर्नुहोस्',
         sales_cta2: 'सबै सेवा हेर्नुहोस्',
-        sales_chart_title: 'सामान्य प्रोडक्ट क्याम्पेन नतिजा',
-        sm1_l: 'सेल्स वृद्धि',
-        sm2_l: 'ROAS',
+        sales_chart_title: 'सामान्य प्रोडक्ट क्याम्पेन लक्ष्य',
+        sm1_l: 'सेल्स वृद्धि लक्ष्य',
+        sm2_l: 'लक्षित ROAS',
         sm3_l: 'कार्ट रिकभरी',
         sm4_l: 'पहिलो सेलमा समय',
-        ind_label: 'हामी कसलाई मद्दत गर्छौं',
-        ind_title: 'हामी जान्ने उद्योगहरू।',
-        ind_desc: 'हामीले नेपालभरका व्यवसायसँग काम गरेका छौं — पारिवारिक पसलदेखि द्रुत बढ्दो स्टार्टअपसम्म।',
-        ind_badge_t: '३.८× औसत प्रतिफल',
-        ind_badge_d: 'नेपालका रिटेल, सेवा र ई-कमर्स ग्राहकहरूमा',
-        ind_badge_p: 'स्थानीय विशेषज्ञता',
-        ind_copy_t: 'पहिलो क्लिकदेखि दोहोरिने ग्राहकसम्म — तपाईंको उद्योग अनुसार।',
-        ind_copy_d: 'हरेक उद्योगको आफ्नै खरिद यात्रा हुन्छ। हामी फनललाई तपाईंको ग्राहकले निर्णय गर्ने तरिका अनुसार मिलाउँछौं।',
-        how_title: 'तपाईंको क्षेत्रमा यो कसरी काम गर्छ',
-        how1_b: 'अनुसन्धान र लक्ष्यीकरण:',
-        how1_d: 'हामी तपाईंको स्थानीय दर्शक, प्रतिस्पर्धी र खरिद ट्रिगर अध्ययन गर्छौं।',
-        how2_b: 'उद्योग-विशिष्ट फनल:',
-        how2_d: 'ल्यान्डिङ पेज, अफर र क्रिएटिभ तपाईंको निचका लागि अनुकूलित हुन्छ।',
-        how3_b: 'स्वचालित फलोअप र स्केलिङ:',
-        how3_d: 'WhatsApp/इमेल अनुक्रमले लीड पोषण गर्छ, दैनिक अप्टिमाइजेसनले बजेट सार्छ।',
-        chip1: 'रिटेल र पसल',
-        chip2: 'हस्पिटालिटी र क्याफे',
-        chip3: 'शिक्षा र संस्थान',
-        chip4: 'स्वास्थ्य र वेलनेस',
-        chip5: 'रियल इस्टेट',
-        chip6: 'ई-कमर्स',
-        chip7: 'टेक स्टार्टअप',
-        chip8: 'स्थानीय सेवा',
         audit_title: 'नि:शुल्क अडिटका लागि तयार हुनुहुन्छ?',
         audit_desc: 'आफ्नो नाम र WhatsApp नम्बर दिनुहोस् — २४ घण्टामा अनुकूलित ग्रोथ प्लान पठाउँछौं।',
         audit_note: 'क्रेडिट कार्ड छैन · प्रतिबद्धता छैन · १००% नि:शुल्क',
@@ -3188,7 +3228,7 @@
         audit_or: 'वा',
         wa_or_prefix: 'WhatsApp मन पर्छ? सिधै म्यासेज गर्नुहोस्',
         footer_loc: 'काठमाडौं, नेपाल · hello@ankur.agency',
-        footer_legal: '© २०२५ Ankur Digital. नेपालमा दर्ता · PAN/VAT बिल उपलब्ध · मासिक बिलिङ · लामो सम्झौता छैन।'
+        footer_legal: '© २०२५ Ankur Digital · काठमाडौं, नेपाल · अनुरोधमा PAN/VAT बिल · मासिक बिलिङ · लामो सम्झौता छैन।'
       };
 
       var original = {};
