@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Fix my page</title></head>
+<body style="font-family:system-ui,sans-serif;max-width:32rem;margin:2rem auto;padding:0 1rem;color-scheme:light dark">
+<h1>Fix my page</h1>
+<p>Choose your website’s .html file. A corrected copy named <b>index.html</b> will download.</p>
+<input type="file" id="pick" accept=".html,.htm,.txt">
+<p id="out" role="status"></p>
+<script id="fixer">
+function fix(html) {
+  var missing = [];
+  function swap(name, find, put) {
+    if (!find.test(html)) { missing.push(name); return; }
+    html = html.replace(find, function () { return put; });
+  }
+  var S = '<scr' + 'ipt', E = '</scr' + 'ipt>';
+  var form = [
+    S + '>',
+    'if (window.emailjs) emailjs.init({ publicKey: "q5q4ccaiNkYfh_VKa" });',
+    'document.getElementById("audit-form").addEventListener("submit", function (event) {',
+    '  event.preventDefault();',
+    '  var form = this;',
+    '  var btn = document.getElementById("audit-submit-btn");',
+    '  var status = document.getElementById("form-status");',
+    '  function done(color, text) { status.style.color = color; status.textContent = text; btn.disabled = false; }',
+    '  function fail(error) { console.error(error); done("#fca5a5", "Something went wrong. Please message us on WhatsApp."); }',
+    '  if (!window.emailjs) return fail("EmailJS not loaded");',
+    '  status.textContent = "Sending your request...";',
+    '  btn.disabled = true;',
+    '  emailjs.sendForm("service_aorneyd", "template_7e7aaxv", form).then(function () {',
+    '    form.reset();',
+    '    done("#86efac", "Thanks! We will message you on WhatsApp soon.");',
+    '  }, fail);',
+    '});',
+    E
+  ].join("\n");
+
+  swap("EmailJS link", /<script[^>]*src="https:\/\/jsdelivr\.net"[^>]*>\s*<\/script>/,
+    S + ' src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4.4.1/dist/email.min.js">' + E);
+  swap("broken script", /\s*type="text\/javascript"\s+emailjs\.init[\s\S]*?<\/script>/,
+    "\n  " + E + "\n\n  " + form);
+  swap("WhatsApp link", /href="https:\/\/wa\.me"/, 'href="https://wa.me/9779813524165"');
+  swap("English year", /© 2025/, "© 2026");
+  swap("Nepali year", /© २०२५/, "© २०२६");
+  return { html: html, missing: missing };
+}
+if (typeof document !== "undefined") document.getElementById("pick").onchange = function () {
+  var file = this.files[0];
+  if (!file) return;
+  file.text().then(function (text) {
+    var r = fix(text);
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([r.html], { type: "text/html" }));
+    a.download = "index.html";
+    a.textContent = "Download index.html";
+    var out = document.getElementById("out");
+    out.textContent = (r.missing.length ? "Not found (check these): " + r.missing.join(", ") + ". " : "All fixes applied. ");
+    out.appendChild(a);
+    a.click();
+  });
+};
+</script>
+</body></html>
